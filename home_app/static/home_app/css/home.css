@@ -1,0 +1,80 @@
+.profile-block {
+    gap: 2vh;
+}
+
+
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6vh;
+}
+
+
+.contact {
+    display: flex;
+    flex-direction: row;
+    gap: 0.8vw;
+}
+
+.avatar {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    width: 4.7vh;
+    height: 4.7vh;
+
+    overflow: hidden;
+    border-radius: 1234px;
+}
+
+.avatar img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    
+}
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-around;
+
+    height: fill;
+}
+
+.contact-text h3 {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.contact-list p {
+    font-size: 0.85rem;
+}
+
+.requests p {
+    color: #81818D;
+    
+}
+
+.post-loader {
+    width: 100%;
+    height: 50px;
+    position: relative;
+    bottom: 70px;
+}
+
+.empty-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 3vh;
+}
+.empty-section h2 {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
